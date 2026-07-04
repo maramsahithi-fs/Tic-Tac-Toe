@@ -1,0 +1,126 @@
+* {
+    margin : 0 ;
+    padding : 0;
+}
+
+body {
+    background-color: #4F7C82;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    height: 70vh;
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.box:hover {
+    transform : scale(1.06);
+    box-shadow : 0 10px 20px rgba(0,0,0,.35);
+}
+
+#turn-indicator {
+    color : white;
+    margin : 20px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.scoreboard {
+    display : flex;
+    justify-content : center;
+    gap : 40px;
+    color : white;
+    margin : 20px;
+}
+
+.game {
+    height : 60vmin ;
+    width : 60vmin ;
+    display: flex ;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height : 18vmin;
+    width : 18vmin ;
+    border-radius: 16px;
+    border: none;
+    box-shadow: 0 0 16px rgba(0,0,0,0.2);
+    font-size: 8vmin;
+    color : #b0413b;
+    background-color: #ffffc7;
+
+}
+
+#reset-btn {
+    padding : 16px ;
+    font-size: 20px;
+    background-color: #191913;
+    color : #fff;
+    border-radius: 16px;
+    border: none;
+}
+
+#reset-btn:hover {
+     
+    background-color: #41413b;
+     
+}
+
+#new-btn {
+    padding : 16px ;
+    font-size: 20px;
+    background-color: #191913c7;
+    color : #fff;
+    border-radius: 16px;
+    border: none;
+}
+
+#new-btn:hover {
+    background-color: #41413b;
+}
+
+#msg {
+    font-size: 30px;
+    margin-top: 3px;
+    margin-bottom: 3px;
+    color: #ffffc7;
+}
+
+.msg-container {
+    /* margin-bottom: 46px; */
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column ;
+    gap: 64px;
+}
+
+.hide {
+    display : none ;
+}
+
+.winner {
+    background : #00ff99;
+    color : white !important;
+    animation : glow 0.7s infinite alternate ;
+}
+
+@keyframes glow {
+    from {
+        transform : scale(1);
+        box-shadow : 0 0 10px #00ff99;
+    }
+    to {
+        transform : scale(1.08);
+        box-shadow : 0 0 30px #00ff99;
+    }
+}
